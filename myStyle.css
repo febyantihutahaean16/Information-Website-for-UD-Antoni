@@ -1,0 +1,174 @@
+body{
+    
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-image: url(img/bg3.jpg);  
+    height: 50em;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+}
+.container-fluid {
+    background-color: rgb(213, 213, 213);
+    height: 5pc;
+}
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 40px;
+}
+p{
+    position: relative;
+    left: 8px;
+    top: 5px;
+    float: right;
+    font-size:2pc;
+    font-weight: bold;
+    
+}
+.navbar-brand p{
+    position: relative;
+    left: 8px;
+    top: 5px;
+    float: right;
+    font-size:2pc;
+    font-weight: bold;
+}
+
+nav .nav-tabs{
+    display: flex;
+    align-self:flex-end;
+    
+    
+    
+}
+nav .nav-item:hover{
+    background-color: azure;
+    border-radius: 10px;
+}
+nav .nav-item{
+    margin-right: 2pc;
+}
+footer {
+    
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(213, 213, 213);
+    overflow-x: hidden;
+  }
+#logo1{
+    display: flex;
+    border-radius: 20pc;
+    position: relative;
+    top: 15px;
+    left: 10px;
+    
+}
+.foto1 img{
+    border-radius: 50%;
+}
+.foto2 img{
+    border-radius: 50%;
+}
+.foto3 img{
+    border-radius: 50%;
+}
+.foto4 img{
+    border-radius: 50%;
+}
+.foto5 img{
+    border-radius: 50%;
+}
+.foto1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative ;
+    right: 30pc;
+    top:40px;
+    font-size: 150%;
+
+}
+.foto2{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    bottom: 15pc ;
+    align-items: center;
+
+}
+.foto3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    left: 30pc;
+    bottom: 32.5pc;
+    
+}
+.foto4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position:relative;
+    bottom: 23pc;
+    right: 15pc;
+    
+}
+.foto5{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    bottom: 40.3pc;
+    left: 17pc;
+}
+p{
+    font-size: 20px;
+}
+
+.ft1{
+    text-align: left ;
+    font-size: 20px;
+}
+.ft2{
+    text-align: right;
+    position: relative;
+    left: 8pc;
+    bottom: 6pc;
+    font-size:20px ;
+}
+.carousel-inner{
+    margin: auto;
+    padding: 10%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    right: 20pc;
+}
+.carousel-inner img{
+    margin: auto;
+    padding: 10px;
+}
+
+.carousel-item.active{
+    display: flex;
+    flex-direction: row;
+}
+.satu{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    
+}
+
+.about{
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(213, 213, 213);
+    overflow-x: hidden;
+    overflow-y: hidden;
+    position: relative;
+    bottom: 37pc;
+}
